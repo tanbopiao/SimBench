@@ -9,6 +9,20 @@
 > 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 ---
 
+
+## Agent 一键接入
+
+给智能体/Agent 用的最短路径：
+
+```bash
+# 1. 安装
+pip install simbench
+
+# 3. 验证（从源码克隆本仓后）
+# 见 README 快速开始
+```
+
+完整自装手册（环境确认 → 安装 → 接入方式 → 验证 → 常见问题）见 **[docs/agent-setup.md](docs/agent-setup.md)**；何时用哪个组件见根目录 `SKILL.md`。
 ## English
 
 When you claim "my agent scheduler sustains 30 concurrent tasks with zero pending residue" or "all six capability engines are supported", that claim is only as good as the harness behind it. SimBench distills the ZONGYUAN-ROOT verification harnesses into a dependency-free library:
